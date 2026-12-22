@@ -1,5 +1,7 @@
 # Govee Skill for OpenClaw
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Control Govee smart lights, LED strips, and other devices via the Govee Developer API.
 
 ## What is OpenClaw?
